@@ -1,0 +1,24 @@
+{
+  "version": "1.2.0",
+  "checks": [
+    "NVIDIA 4GB threshold",
+    "green/yellow/red thresholds",
+    "DPAPI quota persistence",
+    "daily quota reset",
+    "free voice restriction",
+    "paid unrestricted access",
+    "RSA valid/tampered/other-device/expired licenses",
+    "real GTX 1060 DirectML 3-second inference"
+  ],
+  "benchmark": {
+    "gpu": "GTX 1060 6GB",
+    "averageMs": 83.4,
+    "p95Ms": 99.2,
+    "blocks": 37
+  },
+  "limitations": [
+    "No real payment server connected",
+    "Local quota is not anti-tamper commercial enforcement",
+    "Microphone listening and installer end-to-end not manually verified"
+  ]
+}

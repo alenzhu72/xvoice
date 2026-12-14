@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net8.0-windows</TargetFramework><OutputType>Exe</OutputType><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><DefineConstants>DIRECTML;RVC_QUALITY</DefineConstants><StartupObject>CommercialCheck</StartupObject></PropertyGroup>
+<ItemGroup><Compile Include="../../StableGpu/*.cs"/><PackageReference Include="Microsoft.ML.OnnxRuntime.DirectML" Version="1.24.4"/><PackageReference Include="NAudio.WinMM" Version="2.2.1"/><PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0"/></ItemGroup>
+</Project>
